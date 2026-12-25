@@ -19,7 +19,7 @@
 ### 选中文件时
 
 <p align="center">
-  <img src="docs/screenshots/context-menu-file.webp" width="320" alt="选中文件后的右键菜单，包含移动文件到、复制文件到、常用目录、拷贝路径、剪切、隐藏、进入路径和彻底删除等操作">
+  <img src="docs/screenshots/context-menu-file.png" width="320" alt="选中文件后的右键菜单，包含移动文件到、复制文件到、常用目录、拷贝路径、剪切、隐藏、进入路径和彻底删除等操作">
 </p>
 <p align="center"><sub>在文件上右键：图中「移动文件到」「复制文件到」「常用目录」等项目由右键侠加入。</sub></p>
 
@@ -36,7 +36,7 @@
 ### 在文件夹空白处右键
 
 <p align="center">
-  <img src="docs/screenshots/context-menu-folder.webp" width="250" alt="文件夹空白处右键菜单，包含新建文件、拷贝当前路径、隐藏全部文件、显示全部文件、常用目录和进入路径">
+  <img src="docs/screenshots/context-menu-folder.png" width="250" alt="文件夹空白处右键菜单，包含新建文件、拷贝当前路径、隐藏全部文件、显示全部文件、常用目录和进入路径">
 </p>
 <p align="center"><sub>在文件夹空白处右键：无需先选中文件，就能新建文件、拷贝当前目录路径或批量切换隐藏状态。</sub></p>
 
