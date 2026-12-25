@@ -1,0 +1,91 @@
+name: RightMan
+options:
+  bundleIdPrefix: com.rightman
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: "NO"
+    GENERATE_INFOPLIST_FILE: "NO"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    ALWAYS_SEARCH_USER_PATHS: "NO"
+  configs:
+    Debug:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+
+packages:
+  RightManKit:
+    path: RightManKit
+
+targets:
+  RightMan:
+    type: application
+    platform: macOS
+    sources:
+      - path: RightMan
+        excludes:
+          - Info.plist
+          - RightMan.entitlements
+    dependencies:
+      - package: RightManKit
+      - target: RightManFinder
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rightman.app
+        PRODUCT_NAME: RightMan
+        INFOPLIST_FILE: RightMan/Info.plist
+        CODE_SIGN_ENTITLEMENTS: RightMan/RightMan.entitlements
+
+  RightManFinder:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: RightManFinder
+        excludes:
+          - Info.plist
+          - RightManFinder.entitlements
+    dependencies:
+      - package: RightManKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rightman.app.finder
+        PRODUCT_NAME: RightManFinder
+        INFOPLIST_FILE: RightManFinder/Info.plist
+        CODE_SIGN_ENTITLEMENTS: RightManFinder/RightManFinder.entitlements
+
+  RightManTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: RightManTests
+    dependencies:
+      - package: RightManKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rightman.tests
+        PRODUCT_NAME: RightManTests
+        PRODUCT_MODULE_NAME: RightManTests
+        GENERATE_INFOPLIST_FILE: "YES"
+
+schemes:
+  RightMan:
+    build:
+      targets:
+        RightMan: all
+        RightManFinder: all
+        RightManTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - RightManTests

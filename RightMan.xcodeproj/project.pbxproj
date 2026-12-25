@@ -1,0 +1,573 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		176D85D57EF4F96DFB3A4486 /* FinderExtensionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A23E2ADD54B63861CEB5366 /* FinderExtensionState.swift */; };
+		19B43723F1D92FE80E9DCB32 /* RightManKit in Frameworks */ = {isa = PBXBuildFile; productRef = 63FA67C4F218A3B465107270 /* RightManKit */; };
+		30DF6CF9F867E233B2375FDF /* ServicesMenu.strings in Resources */ = {isa = PBXBuildFile; fileRef = 43A9DC9AD79D4C93FF56B1ED /* ServicesMenu.strings */; };
+		4206BB9DC055926A52E824F4 /* TextServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FCBF77645C738305BE79CD4 /* TextServices.swift */; };
+		4349A91B2CCD3743F9BEF9D7 /* RightManKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7BA76E2456308ADD7FD17129 /* RightManKit */; };
+		4EDA4BBEB6523019705C2B11 /* MenuIconTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9A1EF9465BC6EA9DE03CEEB /* MenuIconTests.swift */; };
+		50D517168B9E60B8ABD9D64C /* NewFileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8BA19F3ACEA061F5C90D70B /* NewFileTests.swift */; };
+		61808D10F6260368B3ACF875 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 43045939B12EFD2A33750C82 /* InfoPlist.strings */; };
+		9E24B9AF227678C6FB3891BE /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 091625FBDE3300FE00050B95 /* AppIcon.icns */; };
+		6ED29802789EF9B3D182EB1A /* FileOperationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88262772C8A3F04355F8FBE9 /* FileOperationTests.swift */; };
+		7464D2EF84DD74319F7B88A1 /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 861A7D5F844E707D3DEA04C7 /* FinderSync.swift */; };
+		82E5A486302FCF5EE24CAF38 /* RightManKit in Frameworks */ = {isa = PBXBuildFile; productRef = CEB81BEFD1A7A1E114122CEE /* RightManKit */; };
+		9553764026F122E6A1509E2D /* ConfigAndMenuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F03F1951BB76EB46BE22D35 /* ConfigAndMenuTests.swift */; };
+		97CBE45A4D68E875F46331DC /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 01D28070D4DCE2F55C2CCB97 /* InfoPlist.strings */; };
+		A9EFABDAB13D0B7CBF48BC32 /* LocalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E862600A8CE0F12E6E6567 /* LocalizationTests.swift */; };
+		AC03A9D8FACC474C583E0958 /* TextServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA18595EB6EB5C6026080961 /* TextServiceTests.swift */; };
+		AC0B111916A4D29A617923A7 /* RightManKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52A1F68806DE1FB02DE290F9 /* RightManKitTests.swift */; };
+		B3BDBF27ED0A9B2C46EE48E3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4140C23818736A9E6F4DDC00 /* SettingsView.swift */; };
+		CFCB4EBF7151B03F2AE04682 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0314027536140F9CE9F470C /* AppDelegate.swift */; };
+		D7EA4A51CBD321E1FFCF991E /* MenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80B66D5D964D3FEF0AA2180 /* MenuBuilder.swift */; };
+		DA6820C755CD7C57EBD3A972 /* ActionRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27B1A9260DF76A97A9E7714 /* ActionRouter.swift */; };
+		E48570B40895495DC7526969 /* SettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF7E6DC288A6C2BA41CF7735 /* SettingsModel.swift */; };
+		EAD89A4E2D4011D6C703F638 /* RightManFinder.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 30C47B1F79050A53220A3AE3 /* RightManFinder.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EE21B62B98016316B6B46CEF /* DirectoryTransferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 721928CBA6EFCAD8D73693B7 /* DirectoryTransferTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E09F9FF4FA9484A499496C58 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4BA47ECFE26238AEE1D9A0AF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9B834D72D2F6AD82F9CC2CE2;
+			remoteInfo = RightManFinder;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2BCF63E0F0E9062EBC166602 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EAD89A4E2D4011D6C703F638 /* RightManFinder.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		150E41B12906D6895818606C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1CFC2332E319A6BE720E0E86 /* RightMan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RightMan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21E862600A8CE0F12E6E6567 /* LocalizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationTests.swift; sourceTree = "<group>"; };
+		2D043059641740D909EC96AE /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/ServicesMenu.strings; sourceTree = "<group>"; };
+		30C47B1F79050A53220A3AE3 /* RightManFinder.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RightManFinder.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4140C23818736A9E6F4DDC00 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4F03F1951BB76EB46BE22D35 /* ConfigAndMenuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigAndMenuTests.swift; sourceTree = "<group>"; };
+		52A1F68806DE1FB02DE290F9 /* RightManKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RightManKitTests.swift; sourceTree = "<group>"; };
+		6FCBF77645C738305BE79CD4 /* TextServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextServices.swift; sourceTree = "<group>"; };
+		091625FBDE3300FE00050B95 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		721928CBA6EFCAD8D73693B7 /* DirectoryTransferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectoryTransferTests.swift; sourceTree = "<group>"; };
+		861A7D5F844E707D3DEA04C7 /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		88262772C8A3F04355F8FBE9 /* FileOperationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileOperationTests.swift; sourceTree = "<group>"; };
+		9905303E16A4AFBF423C6293 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		9A23E2ADD54B63861CEB5366 /* FinderExtensionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderExtensionState.swift; sourceTree = "<group>"; };
+		9CDDFD4F6E357A067E0D5B70 /* RightManTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RightManTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA18595EB6EB5C6026080961 /* TextServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextServiceTests.swift; sourceTree = "<group>"; };
+		AF3D63A6F6224924FA2D020D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		C5B5D820914A46ADA68C7A0A /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		D9A1EF9465BC6EA9DE03CEEB /* MenuIconTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuIconTests.swift; sourceTree = "<group>"; };
+		DD9274983D6AB1F75AC95531 /* RightManKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RightManKit; path = RightManKit; sourceTree = SOURCE_ROOT; };
+		EF7E6DC288A6C2BA41CF7735 /* SettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModel.swift; sourceTree = "<group>"; };
+		F0314027536140F9CE9F470C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F27B1A9260DF76A97A9E7714 /* ActionRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionRouter.swift; sourceTree = "<group>"; };
+		F36AA9230B68057A04226E26 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/ServicesMenu.strings"; sourceTree = "<group>"; };
+		F80B66D5D964D3FEF0AA2180 /* MenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBuilder.swift; sourceTree = "<group>"; };
+		F8BA19F3ACEA061F5C90D70B /* NewFileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFileTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		25B37A7CD0B5298F6C0868C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82E5A486302FCF5EE24CAF38 /* RightManKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		736440C1F6BEBC80E45AEB46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4349A91B2CCD3743F9BEF9D7 /* RightManKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96DE35D30F30D6606C173DDB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19B43723F1D92FE80E9DCB32 /* RightManKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		042DC62EDDA62FE9E66DBB19 /* RightManTests */ = {
+			isa = PBXGroup;
+			children = (
+				4F03F1951BB76EB46BE22D35 /* ConfigAndMenuTests.swift */,
+				721928CBA6EFCAD8D73693B7 /* DirectoryTransferTests.swift */,
+				88262772C8A3F04355F8FBE9 /* FileOperationTests.swift */,
+				21E862600A8CE0F12E6E6567 /* LocalizationTests.swift */,
+				D9A1EF9465BC6EA9DE03CEEB /* MenuIconTests.swift */,
+				F8BA19F3ACEA061F5C90D70B /* NewFileTests.swift */,
+				52A1F68806DE1FB02DE290F9 /* RightManKitTests.swift */,
+				AA18595EB6EB5C6026080961 /* TextServiceTests.swift */,
+			);
+			path = RightManTests;
+			sourceTree = "<group>";
+		};
+		64A06791339AFB491858A61A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CFC2332E319A6BE720E0E86 /* RightMan.app */,
+				30C47B1F79050A53220A3AE3 /* RightManFinder.appex */,
+				9CDDFD4F6E357A067E0D5B70 /* RightManTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8591710E051CC4D5CF8B1627 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F0314027536140F9CE9F470C /* AppDelegate.swift */,
+				6FCBF77645C738305BE79CD4 /* TextServices.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		952B47483A95948D103DE715 = {
+			isa = PBXGroup;
+			children = (
+				D97E9FF75E8A8843821A0777 /* Packages */,
+				DA45C1A115D8398BF706BC52 /* RightMan */,
+				FF8372EFAF539C5395AB05FF /* RightManFinder */,
+				042DC62EDDA62FE9E66DBB19 /* RightManTests */,
+				64A06791339AFB491858A61A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB7DB6ECA0A702DB683B4195 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9A23E2ADD54B63861CEB5366 /* FinderExtensionState.swift */,
+				EF7E6DC288A6C2BA41CF7735 /* SettingsModel.swift */,
+				4140C23818736A9E6F4DDC00 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D97E9FF75E8A8843821A0777 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DD9274983D6AB1F75AC95531 /* RightManKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		DA45C1A115D8398BF706BC52 /* RightMan */ = {
+			isa = PBXGroup;
+			children = (
+				8591710E051CC4D5CF8B1627 /* App */,
+				091625FBDE3300FE00050B95 /* AppIcon.icns */,
+				43045939B12EFD2A33750C82 /* InfoPlist.strings */,
+				43A9DC9AD79D4C93FF56B1ED /* ServicesMenu.strings */,
+				BB7DB6ECA0A702DB683B4195 /* Settings */,
+			);
+			path = RightMan;
+			sourceTree = "<group>";
+		};
+		FF8372EFAF539C5395AB05FF /* RightManFinder */ = {
+			isa = PBXGroup;
+			children = (
+				F27B1A9260DF76A97A9E7714 /* ActionRouter.swift */,
+				861A7D5F844E707D3DEA04C7 /* FinderSync.swift */,
+				F80B66D5D964D3FEF0AA2180 /* MenuBuilder.swift */,
+				01D28070D4DCE2F55C2CCB97 /* InfoPlist.strings */,
+			);
+			path = RightManFinder;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		162AF5D3B28AAD824A6C5FD0 /* RightMan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1785B8703524ED5E1D8CE05 /* Build configuration list for PBXNativeTarget "RightMan" */;
+			buildPhases = (
+				FE32BA3A8B94915C5D139440 /* Sources */,
+				F872C00C5494CAD666C8DC2A /* Resources */,
+				96DE35D30F30D6606C173DDB /* Frameworks */,
+				2BCF63E0F0E9062EBC166602 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC075A4E7CCC8ED74622E6AC /* PBXTargetDependency */,
+			);
+			name = RightMan;
+			packageProductDependencies = (
+				63FA67C4F218A3B465107270 /* RightManKit */,
+			);
+			productName = RightMan;
+			productReference = 1CFC2332E319A6BE720E0E86 /* RightMan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8D5C046A5379B8E13495CE4F /* RightManTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D5B847B0A41E3D641CBB839 /* Build configuration list for PBXNativeTarget "RightManTests" */;
+			buildPhases = (
+				AB0E1CA02FF464A20EE78974 /* Sources */,
+				736440C1F6BEBC80E45AEB46 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RightManTests;
+			packageProductDependencies = (
+				7BA76E2456308ADD7FD17129 /* RightManKit */,
+			);
+			productName = RightManTests;
+			productReference = 9CDDFD4F6E357A067E0D5B70 /* RightManTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9B834D72D2F6AD82F9CC2CE2 /* RightManFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0A14983F20B8502B3EF0CA2 /* Build configuration list for PBXNativeTarget "RightManFinder" */;
+			buildPhases = (
+				513F6D20666CAE83CF8F9126 /* Sources */,
+				6A32E2E7DE243A336A3F8234 /* Resources */,
+				25B37A7CD0B5298F6C0868C8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RightManFinder;
+			packageProductDependencies = (
+				CEB81BEFD1A7A1E114122CEE /* RightManKit */,
+			);
+			productName = RightManFinder;
+			productReference = 30C47B1F79050A53220A3AE3 /* RightManFinder.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4BA47ECFE26238AEE1D9A0AF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					162AF5D3B28AAD824A6C5FD0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					8D5C046A5379B8E13495CE4F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					9B834D72D2F6AD82F9CC2CE2 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 5A1B2A0D1B85AEFFEBC1E2CA /* Build configuration list for PBXProject "RightMan" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 952B47483A95948D103DE715;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C7F3F8C407C4731A0E69A12A /* XCLocalSwiftPackageReference "RightManKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 64A06791339AFB491858A61A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				162AF5D3B28AAD824A6C5FD0 /* RightMan */,
+				9B834D72D2F6AD82F9CC2CE2 /* RightManFinder */,
+				8D5C046A5379B8E13495CE4F /* RightManTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A32E2E7DE243A336A3F8234 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97CBE45A4D68E875F46331DC /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F872C00C5494CAD666C8DC2A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61808D10F6260368B3ACF875 /* InfoPlist.strings in Resources */,
+				30DF6CF9F867E233B2375FDF /* ServicesMenu.strings in Resources */,
+				9E24B9AF227678C6FB3891BE /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		513F6D20666CAE83CF8F9126 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA6820C755CD7C57EBD3A972 /* ActionRouter.swift in Sources */,
+				7464D2EF84DD74319F7B88A1 /* FinderSync.swift in Sources */,
+				D7EA4A51CBD321E1FFCF991E /* MenuBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB0E1CA02FF464A20EE78974 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9553764026F122E6A1509E2D /* ConfigAndMenuTests.swift in Sources */,
+				EE21B62B98016316B6B46CEF /* DirectoryTransferTests.swift in Sources */,
+				6ED29802789EF9B3D182EB1A /* FileOperationTests.swift in Sources */,
+				A9EFABDAB13D0B7CBF48BC32 /* LocalizationTests.swift in Sources */,
+				4EDA4BBEB6523019705C2B11 /* MenuIconTests.swift in Sources */,
+				50D517168B9E60B8ABD9D64C /* NewFileTests.swift in Sources */,
+				AC0B111916A4D29A617923A7 /* RightManKitTests.swift in Sources */,
+				AC03A9D8FACC474C583E0958 /* TextServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE32BA3A8B94915C5D139440 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFCB4EBF7151B03F2AE04682 /* AppDelegate.swift in Sources */,
+				176D85D57EF4F96DFB3A4486 /* FinderExtensionState.swift in Sources */,
+				E48570B40895495DC7526969 /* SettingsModel.swift in Sources */,
+				B3BDBF27ED0A9B2C46EE48E3 /* SettingsView.swift in Sources */,
+				4206BB9DC055926A52E824F4 /* TextServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC075A4E7CCC8ED74622E6AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9B834D72D2F6AD82F9CC2CE2 /* RightManFinder */;
+			targetProxy = E09F9FF4FA9484A499496C58 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		01D28070D4DCE2F55C2CCB97 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				150E41B12906D6895818606C /* en */,
+				C5B5D820914A46ADA68C7A0A /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		43045939B12EFD2A33750C82 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AF3D63A6F6224924FA2D020D /* en */,
+				9905303E16A4AFBF423C6293 /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		43A9DC9AD79D4C93FF56B1ED /* ServicesMenu.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2D043059641740D909EC96AE /* en */,
+				F36AA9230B68057A04226E26 /* zh-Hans */,
+			);
+			name = ServicesMenu.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0A8C262FC4FF948DF9E96B06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RightMan/RightMan.entitlements;
+				INFOPLIST_FILE = RightMan/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.app;
+				PRODUCT_NAME = RightMan;
+			};
+			name = Release;
+		};
+		0FCEFF2982FB50B23D311A8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RightManFinder/RightManFinder.entitlements;
+				INFOPLIST_FILE = RightManFinder/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.app.finder;
+				PRODUCT_NAME = RightManFinder;
+			};
+			name = Release;
+		};
+		212E182EDA475FF0DFA769E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.tests;
+				PRODUCT_MODULE_NAME = RightManTests;
+				PRODUCT_NAME = RightManTests;
+			};
+			name = Release;
+		};
+		3AEA031411421A5043219B73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RightManFinder/RightManFinder.entitlements;
+				INFOPLIST_FILE = RightManFinder/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.app.finder;
+				PRODUCT_NAME = RightManFinder;
+			};
+			name = Debug;
+		};
+		A3BF811E3D6B30E4335AC97D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E4DE70AA8C8170F681B33A84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EFFC5069168B73C35FC581B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RightMan/RightMan.entitlements;
+				INFOPLIST_FILE = RightMan/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.app;
+				PRODUCT_NAME = RightMan;
+			};
+			name = Debug;
+		};
+		F388943D4FEE7490DEE0A1A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rightman.tests;
+				PRODUCT_MODULE_NAME = RightManTests;
+				PRODUCT_NAME = RightManTests;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D5B847B0A41E3D641CBB839 /* Build configuration list for PBXNativeTarget "RightManTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F388943D4FEE7490DEE0A1A6 /* Debug */,
+				212E182EDA475FF0DFA769E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5A1B2A0D1B85AEFFEBC1E2CA /* Build configuration list for PBXProject "RightMan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4DE70AA8C8170F681B33A84 /* Debug */,
+				A3BF811E3D6B30E4335AC97D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1785B8703524ED5E1D8CE05 /* Build configuration list for PBXNativeTarget "RightMan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFC5069168B73C35FC581B2 /* Debug */,
+				0A8C262FC4FF948DF9E96B06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F0A14983F20B8502B3EF0CA2 /* Build configuration list for PBXNativeTarget "RightManFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AEA031411421A5043219B73 /* Debug */,
+				0FCEFF2982FB50B23D311A8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C7F3F8C407C4731A0E69A12A /* XCLocalSwiftPackageReference "RightManKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RightManKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		63FA67C4F218A3B465107270 /* RightManKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RightManKit;
+		};
+		7BA76E2456308ADD7FD17129 /* RightManKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RightManKit;
+		};
+		CEB81BEFD1A7A1E114122CEE /* RightManKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RightManKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4BA47ECFE26238AEE1D9A0AF /* Project object */;
+}
